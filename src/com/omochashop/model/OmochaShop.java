@@ -48,7 +48,7 @@ public class OmochaShop {
         }
     }
 
-    /** Adds a toy if its ID is not already used. */
+    /** Adds a toy if its ID is not already used. */ 
     public void addToy(Toy toy) throws ShopException {
         if (toy == null) {
             throw new ShopException("Toy cannot be null.");

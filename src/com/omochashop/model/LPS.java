@@ -2,7 +2,6 @@ package com.omochashop.model;
 
 import com.omochashop.annotation.ToyInfo;
 import com.omochashop.exception.ShopException;
-
 /**
  * Littlest Pet Shop toy class.
  */

@@ -10,7 +10,7 @@ public final class InputCheck {
     private InputCheck() {
     }
 
-    /** Trims text and rejects empty values, semicolons, or line breaks. */
+    /** Trims text and rejects empty values, semicolons, or line breaks. */ 
     public static String checkText(String value, String label) throws ShopException {
         if (value == null || value.trim().isEmpty()) {
             throw new ShopException(label + " cannot be empty.");

@@ -17,7 +17,7 @@ import javax.swing.JPanel;
 import javax.swing.JTextField;
 
 /**
- * Window with a form to add a new toy.
+ * window with form to add a new SYLVANIAAN or lps - nur
  */
 public class AddToyFrame extends JFrame {
     private OmochaShop shop;
@@ -100,7 +100,7 @@ public class AddToyFrame extends JFrame {
         }
     }
 
-    /** Resets all input fields in the form. */
+    /** Resets all input fields in the form */
     public void clearForm() {
         idField.setText("");
         nameField.setText("");

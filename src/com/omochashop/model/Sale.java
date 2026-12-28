@@ -11,7 +11,7 @@ public class Sale {
     private final double paid;
     private final String date;
 
-    public Sale(Customer customer, Toy toy, double paid, String date) {
+    public Sale(Customer customer, Toy toy, double paid, String date) { 
         this.customer = customer;
         this.toy = toy;
         this.paid = paid;

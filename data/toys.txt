@@ -1,0 +1,11 @@
+# Format:
+# LPS;toyId;name;price;stockCount;animalType;hasBobbleHead
+# SYLVANIAN;toyId;name;price;stockCount;familyName;isCollectibleSet
+LPS;LPS-001;Sunny Collie Pup;24.99;12;Collie Dog;true
+LPS;LPS-002;Velvet Shorthair Cat;29.50;8;Shorthair Cat;true
+LPS;LPS-003;Honey Cocker Spaniel;21.00;5;Cocker Spaniel;true
+LPS;LPS-004;Pastel Meadow Butterfly;14.50;15;Butterfly;false
+SYLVANIAN;SYL-001;Chocolate Rabbit Family;34.99;10;Chocolate Rabbit;true
+SYLVANIAN;SYL-002;Silk Cat Family Set;32.00;6;Silk Cat;true
+SYLVANIAN;SYL-003;Red Roof Cozy Cottage;59.99;3;Hopscotch Rabbit;false
+SYLVANIAN;SYL-004;Limited Husky Twins;19.99;1;Husky;true

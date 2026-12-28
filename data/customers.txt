@@ -1,0 +1,5 @@
+# Format: customerId;name;contactInfo;loyaltyPoints
+CUST-001;Elif Yilmaz;elif.yilmaz@example.com;140
+CUST-002;Mert Kaya;mert.kaya@example.com;60
+CUST-003;Zeynep Demir;zeynep.demir@example.com;240
+CUST-004;Can Arslan;can.arslan@example.com;20

@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"com.omochashop.annotation"},{"l":"com.omochashop.event"},{"l":"com.omochashop.exception"},{"l":"com.omochashop.gui"},{"l":"com.omochashop.io"},{"l":"com.omochashop.main"},{"l":"com.omochashop.model"}];updateSearchResults();

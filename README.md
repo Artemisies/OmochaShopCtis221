@@ -5,7 +5,7 @@ CTIS 221 project - toy shop inventory and sales app built with Java Swing.
 group members
 - Artemii Prikhodko
 - Aishanur Zalova
-- Beyza
+- Beyza Ulupinar
 
 Import the folder into Eclipse as an existing project
 - Run the app: src/com/omochashop/main/Main.java

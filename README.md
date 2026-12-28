@@ -13,3 +13,5 @@ Import the folder into Eclipse as an existing project
 
 Data files
 Saved in the data/ folder (toys.txt, customers.txt, and sales.txt after saving).
+
+github url: https://github.com/Artemisies/OmochaShopCtis221/tree/main
